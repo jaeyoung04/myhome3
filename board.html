@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura | 게시판 Q&A</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.8/dist/web/static/pretendard-dynamic-subset.css" />
+</head>
+<body>
+    <a href="#main-content" class="skip-link i18n" data-ko="본문 바로가기" data-en="Skip to Content">본문 바로가기</a>
+    <div class="custom-cursor" aria-hidden="true"></div>
+
+    <header class="navbar scrolled" role="banner" style="background: rgba(253, 253, 253, 0.85); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border-color); padding: 1rem 0;">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html" aria-label="Aura 홈페이지로 이동">Aura.</a>
+            </div>
+            <nav class="nav-links" role="navigation" aria-label="메인 네비게이션">
+                <a href="index.html" class="i18n" data-ko="학회 홈" data-en="Home">학회 홈</a>
+                <a href="notice.html" class="i18n" data-ko="학회 공지" data-en="Notice">학회 공지</a>
+                <a href="portfolio.html" class="i18n" data-ko="프로젝트" data-en="Projects">프로젝트</a>
+                <a href="board.html" class="i18n" data-ko="게시판 / Q&A" data-en="Q&A Board">게시판 / Q&A</a>
+            </nav>
+            <div class="nav-cta">
+                <button id="lang-toggle" class="btn-lang" aria-label="언어 변경">EN</button>
+                <a href="board.html" class="btn-outline i18n" data-ko="지원하기" data-en="Apply Now" style="text-decoration:none; display:inline-block;">지원하기</a>
+            </div>
+            <button class="mobile-menu-btn" aria-label="모바일 메뉴 열기" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section id="board" class="board-section fade-up" aria-labelledby="board-title">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 id="board-title" class="i18n" data-ko="게시판 / Q&A" data-en="Q&A Board">게시판 / Q&A</h2>
+                    <p class="i18n" data-ko="운영진에게 질문하거나 리크루팅, 활동 관련 의견을 자유롭게 남겨주세요. (실시간 반영)" data-en="Leave questions or feedback about recruiting freely. Real-time updated.">운영진에게 질문하거나 리크루팅, 활동 관련 의견을 자유롭게 남겨주세요. (실시간 반영)</p>
+                </div>
+                <div class="board-container">
+                    <form id="board-form" class="board-form" aria-label="새로운 게시글 등록 폼">
+                        <div class="input-group">
+                            <label for="author" class="i18n" data-ko="작성자(닉네임)" data-en="Author">작성자(닉네임)</label>
+                            <input type="text" id="author" required class="i18n-ph" data-ko="닉네임 혹은 학번을 적어주세요" data-en="Enter your nickname" placeholder="닉네임 혹은 학번을 적어주세요">
+                        </div>
+                        <div class="input-group">
+                            <label for="content" class="i18n" data-ko="보낼 질문이나 의견" data-en="Message">보낼 질문이나 의견</label>
+                            <textarea id="content" rows="4" required class="i18n-ph" data-ko="자유롭게 남겨주세요." data-en="Leave your message freely." placeholder="자유롭게 남겨주세요."></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary i18n" id="submit-btn" data-ko="저장하기" data-en="Submit Post">저장하기</button>
+                    </form>
+                    
+                    <div class="board-list" aria-live="polite">
+                        <ul id="post-list">
+                            <li class="post-item loading-msg i18n" data-ko="데이터를 불러오는 중입니다..." data-en="Loading data...">데이터를 불러오는 중입니다...</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <div class="footer-container">
+            <p class="i18n" data-ko="&copy; 2026 Aura IT 학회. 웹 접근성 안전 설계 준수." data-en="&copy; 2026 Aura IT Club. Fully Accessible">&copy; 2026 Aura IT 학회. 웹 접근성 안전 설계 준수.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

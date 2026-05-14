@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura | 프로젝트 아카이브</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.8/dist/web/static/pretendard-dynamic-subset.css" />
+</head>
+<body>
+    <a href="#main-content" class="skip-link i18n" data-ko="본문 바로가기" data-en="Skip to Content">본문 바로가기</a>
+    <div class="custom-cursor" aria-hidden="true"></div>
+
+    <header class="navbar scrolled" role="banner" style="background: rgba(253, 253, 253, 0.85); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border-color); padding: 1rem 0;">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html" aria-label="Aura 홈페이지로 이동">Aura.</a>
+            </div>
+            <nav class="nav-links" role="navigation" aria-label="메인 네비게이션">
+                <a href="index.html" class="i18n" data-ko="학회 홈" data-en="Home">학회 홈</a>
+                <a href="notice.html" class="i18n" data-ko="학회 공지" data-en="Notice">학회 공지</a>
+                <a href="portfolio.html" class="i18n" data-ko="프로젝트" data-en="Projects">프로젝트</a>
+                <a href="board.html" class="i18n" data-ko="게시판 / Q&A" data-en="Q&A Board">게시판 / Q&A</a>
+            </nav>
+            <div class="nav-cta">
+                <button id="lang-toggle" class="btn-lang" aria-label="언어 변경">EN</button>
+                <a href="board.html" class="btn-outline i18n" data-ko="지원하기" data-en="Apply Now" style="text-decoration:none; display:inline-block;">지원하기</a>
+            </div>
+            <button class="mobile-menu-btn" aria-label="모바일 메뉴 열기" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section id="portfolio" class="showcase fade-up" aria-labelledby="portfolio-title">
+            <div class="showcase-container">
+                <div class="section-header text-center">
+                    <h2 id="portfolio-title" class="i18n" data-ko="프로젝트 아카이브" data-en="Project Archive">프로젝트 아카이브</h2>
+                    <p class="i18n" data-ko="Aura 학회원들이 밤낮없이 치열하게 고민하여 런칭한 서비스 결과물입니다." data-en="Services launched by members after countless hours of dedication.">Aura 학회원들이 밤낮없이 치열하게 고민하여 런칭한 서비스 결과물입니다.</p>
+                </div>
+                <div class="bento-grid">
+                    <div class="bento-item item-1 fade-up delay-1" tabindex="0">
+                        <h3 class="i18n" data-ko="캠퍼스 라이프 빅데이터 대시보드" data-en="Campus Life BigData Dashboard">캠퍼스 라이프 빅데이터 대시보드</h3>
+                        <p class="desc i18n" data-ko="학식, 셔틀버스 실시간 도착 스크래핑 데이터를 학우들에게 직관적으로 제공하는 웹앱 서비스" data-en="Webapp providing scraping data like shuttle times intuitively for students.">학식, 셔틀버스 실시간 도착 스크래핑 데이터를 학우들에게 직관적으로 제공하는 웹앱 서비스</p>
+                        <div class="chart-mock" role="img" aria-label="대시보드 차트"></div>
+                    </div>
+                    <div class="bento-item item-2 fade-up delay-2" tabindex="0">
+                        <h3 class="i18n" data-ko="교내 중앙 연합 관리 플랫폼" data-en="Club Union Manage Platform">교내 중앙 연합 관리 플랫폼</h3>
+                        <div class="metrics">0.8<span class="small">s</span></div>
+                        <p class="desc i18n" data-ko="최적화 스터디를 거쳐 서버 부하를 획기적으로 줄이고 초기 화면 로딩 속도를 달성한 시스템" data-en="System achieving exceptional initial load speed by reducing server load.">최적화 스터디를 거쳐 서버 부하를 획기적으로 줄이고 초기 화면 로딩 속도를 달성한 시스템</p>
+                    </div>
+                    <div class="bento-item item-3 fade-up delay-3" tabindex="0">
+                        <h3 class="i18n" data-ko="Aura 내부 오픈소스 컴포넌트 시스템" data-en="Aura Open-source Web System">Aura 내부 오픈소스 컴포넌트 시스템</h3>
+                        <p class="desc i18n" data-ko="모두가 쉽게 사용할 수 있는 A11y 가이드라인 적용 프런트엔드 라이브러리 개발 오픈소스" data-en="Frontend library open-source applying A11y guidelines accessible to everyone.">모두가 쉽게 사용할 수 있는 A11y 가이드라인 적용 프런트엔드 라이브러리 개발 오픈소스</p>
+                        <div class="design-circle" aria-hidden="true"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <div class="footer-container">
+            <p class="i18n" data-ko="&copy; 2026 Aura IT 학회. 웹 접근성 안전 설계 준수." data-en="&copy; 2026 Aura IT Club. Fully Accessible">&copy; 2026 Aura IT 학회. 웹 접근성 안전 설계 준수.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
